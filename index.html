@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="icon.svg">
+<title>轻简历 · 在线简历制作</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="brand" href="#home"><img width="37" height="40" src="icon.svg" alt="">轻简历</a>
+<nav><a href="#home">首页</a><a href="#templates">简历模板</a><a href="#faq">常见问题</a></nav>
+<button id="mine"><svg viewBox="0 0 24 24"><path d="M3 6q0-2 2-2h5l2 3h7q2 0 2 2v9q0 2-2 2H5q-2 0-2-2z"/></svg>我的简历</button>
+</div></header>
+<main id="home">
+<section class="hero"><div class="wrap split">
+<div class="intro">
+<h1>写好一份简历，<br>开启<span>更多可能<svg viewBox="0 0 240 16" preserveAspectRatio="none"><path d="M2 13Q95 -7 237 8Q242 9 236 13Q123 5 2 15Z" fill="#90baff"/></svg></span></h1>
+<p>精选专业模板，在线编辑，实时预览。<br>轻松导出高清 PDF，让每一次投递更从容。</p>
+<div class="actions"><button class="primary" id="start">开始制作<svg viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button><a href="#templates"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>浏览模板</a></div>
+<small>无需注册<i></i>免费使用<i></i>无水印</small>
+</div>
+<div class="art" aria-hidden="true">
+<div id="back"><div></div></div><div id="front"><div></div></div>
+<svg class="plane" viewBox="0 0 212 112"><path d="M1 99C72 110 118 36 78 46S77 136 163 40" fill="none" stroke="#699eff" stroke-width="2" stroke-dasharray="6 6"/><path fill="#3376ff" d="M130 24L209 2 176 74 165 44Z"/><path fill="#174ece" d="M165 44L147 60 152 35 209 2Z"/><path fill="#aecfff" d="M147 60L157 39 209 2 152 35Z"/></svg>
+</div></div></section>
+<section class="wrap block" id="templates"><h2>精选简历模板</h2><p>选择喜欢的风格，随时切换，保留已填内容</p><div id="gallery"></div></section>
+<section class="wrap block" id="faq"><h2>常见问题</h2>
+<details><summary>制作和导出简历需要付费吗？</summary>所有模板均可免费使用，无需注册，导出的简历不含水印。</details>
+<details><summary>我的简历保存在哪里？</summary>本网站只在当前浏览器中保存一份草稿。清除网站数据或关闭隐私窗口可能会丢失内容，请及时导出备份。</details>
+<details><summary>如何导出 PDF？</summary>在编辑器中点击「导出 PDF」，在打印窗口选择「另存为 PDF」。建议使用 A4 纸张并关闭页眉和页脚。</details>
+</section></main>
+<footer>轻简历 · 简单写好每一份简历</footer>
+<dialog><div class="toolbar"><button id="close">← 返回</button><span id="status"></span><button class="primary" id="print">导出 PDF</button></div>
+<div class="workspace"><form><label>简历模板<select></select></label></form><div class="preview"><div id="paper"></div></div></div></dialog>
+</body></html>
